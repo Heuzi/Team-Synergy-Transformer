@@ -1,4 +1,4 @@
-Code accompanying the paper accepted by FLAIRS-39
+Code accompanying the paper accepted by FLAIRS-39: Learning Team Synergy from Team Composition with a Siamese Transformer
 
 One sentence summary:
 
